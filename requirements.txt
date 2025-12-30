@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+pydantic
+sqlalchemy
+cryptography
+streamlit
+pandas
+fpdf
+requests
